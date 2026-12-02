@@ -16,11 +16,11 @@ class set{
 		int n;
 		
 		// copyconstructor helper function
-		void copyconshelper(node* n, node* p){
+		void copyconshelper(node* n, node* parent){
 			if(n){
 				insert(n->val);
-				copyconshelper(n->left, n->p);
-				copyconshelper(n->right, n->p);
+				copyconshelper(n->left, n->parent);
+				copyconshelper(n->right, n->parent);
 			}
 		}
 		
