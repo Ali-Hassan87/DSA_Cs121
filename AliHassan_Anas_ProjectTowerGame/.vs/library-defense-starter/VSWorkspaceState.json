@@ -1,0 +1,8 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "library-defense-starter\\out\\build\\x64-Debug",
+      "library-defense-starter\\out\\install\\x64-Debug"
+    ]
+  }
+}

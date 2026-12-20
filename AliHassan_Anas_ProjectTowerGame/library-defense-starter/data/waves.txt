@@ -1,0 +1,12 @@
+# One wave per line, pests in spawn order.
+# T = Termite, C = Cockroach, R = Bandicoot rat
+1: T T T T T T
+2: T T C T T C C
+3: T T T T R
+4: C C C C T T T T
+5: T T R T T R C C
+6: C C C C C C T T T T
+7: R T T R T T R C C
+8: C C C R C C C R T T T
+9: R R T T C C R R T T C C
+10: C C C C R T T R C C C R R
